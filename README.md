@@ -29,7 +29,7 @@ Diese werden Danach aufbereitet und mit einen Tortendiagramm dargestellt.
 
 
 
-Freigegeben durch Herrn Brunner,
+Freigegeben durch den zuständigen Projektleiter,
 Erstellt von Bernecker Thomas
 
 
